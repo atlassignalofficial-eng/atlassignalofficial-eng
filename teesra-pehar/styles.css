@@ -228,6 +228,18 @@ li { margin: 4px 0; }
 ol { padding-left: 18px; }
 ol li { margin: 6px 0; }
 
+textarea {
+  width: 100%;
+  margin-top: 8px;
+  background: #100b09;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 12px;
+  font: inherit;
+  line-height: 1.5;
+}
+
 .icon-preview {
   width: 148px;
   height: 148px;

@@ -117,7 +117,7 @@
     if (pmCount) chain.splice(3, 0, pmCount + " PM");
 
     panel.innerHTML =
-      '<article class="card"><h2>तीसरा पहर कंपनी</h2><p class="why">एक Chairman, एक CEO, एक GM। बाकी सीटें काम के हिसाब से बढ़ती और घटती हैं।</p>' +
+      '<article class="card"><h2>तीसरा पहर कंपनी</h2><p class="why">हर सीट एक एजेंट है। एक Chairman, एक CEO, एक GM। बाकी सीटें काम के हिसाब से बढ़ती और घटती हैं। कमज़ोर काम वापस जाता है, और सीखी बात अगली बार याद रहती है।</p>' +
       '<div class="stats"><div class="stat"><b>1</b><span>Chairman</span></div><div class="stat"><b>' + pmCount + '</b><span>PM</span></div><div class="stat"><b>' + headcount(roles) + '</b><span>कुल सीटें</span></div></div>' +
       '<p class="chain">' + chain.join(" → ") + "</p></article>" +
       '<article class="card"><h2>काम का दायरा</h2><p class="why">जो काम चालू है, उसे चुनो। PM और बाकी सीटें उसी हिसाब से बनेंगी।</p>' + scopeHtml + "</article>" +
