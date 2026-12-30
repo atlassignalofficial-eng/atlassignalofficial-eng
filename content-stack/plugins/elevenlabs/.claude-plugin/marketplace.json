@@ -1,0 +1,18 @@
+{
+  "name": "elevenlabs",
+  "owner": {
+    "name": "ElevenLabs",
+    "email": "support@elevenlabs.io"
+  },
+  "description": "ElevenLabs voice AI plugin — text-to-speech, voice agents, agent management via the ElevenLabs hosted MCP server, and Architect skills for building and iterating on ElevenLabs agents.",
+  "plugins": [
+    {
+      "name": "elevenlabs",
+      "source": "./",
+      "description": "ElevenLabs voice AI — text-to-speech, voice agents, and speech engine skills, plus agent management via the ElevenLabs hosted MCP server.",
+      "category": "audio",
+      "license": "MIT",
+      "homepage": "https://elevenlabs.io"
+    }
+  ]
+}

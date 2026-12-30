@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="तीसरा पहर">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="38%" r="70%">
+      <stop offset="0%" stop-color="#3a2418"/>
+      <stop offset="100%" stop-color="#120c09"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#g)"/>
+  <circle cx="256" cy="256" r="214" fill="none" stroke="#e2b15a" stroke-width="10"/>
+  <circle cx="256" cy="256" r="196" fill="none" stroke="#6d3a28" stroke-width="3"/>
+  <ellipse cx="256" cy="318" rx="118" ry="34" fill="#1a100c" stroke="#c9a36a" stroke-width="8"/>
+  <path d="M150 318c8-78 48-118 106-118s98 40 106 118" fill="#241610" stroke="#c9a36a" stroke-width="8"/>
+  <ellipse cx="256" cy="300" rx="62" ry="18" fill="#070504"/>
+  <path d="M256 168v-36" stroke="#e2b15a" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="256" cy="118" r="16" fill="#e2b15a"/>
+  <text x="256" y="430" text-anchor="middle" font-family="Georgia, serif" font-size="42" fill="#f3e6d0">३</text>
+</svg>
