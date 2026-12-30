@@ -5,7 +5,7 @@ window.TEESRA = {
     posts: 4,
     followers: 4,
     following: 0,
-    profileViews30d: 377,
+    dashboardViews30d: 377,
     reels: [
       { title: "रात 3 बजे — कुएँ की आवाज़", part: "भाग 1", views: 1381 },
       { title: "रात 3 बजे — कुएँ की आवाज़", part: "भाग 2", views: 210 },

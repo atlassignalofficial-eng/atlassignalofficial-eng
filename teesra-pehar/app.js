@@ -48,7 +48,7 @@
 
   document.getElementById("aaj").innerHTML =
     '<article class="card"><h2>पेज अभी कहाँ है</h2><p class="note">' + snap.taken + "</p>" +
-    '<div class="stats"><div class="stat"><b>' + snap.followers + '</b><span>फ़ॉलोअर्स</span></div><div class="stat"><b>' + snap.posts + '</b><span>पोस्ट</span></div><div class="stat"><b>' + snap.profileViews30d + '</b><span>30 दिन में प्रोफ़ाइल व्यू</span></div></div>' +
+    '<div class="stats"><div class="stat"><b>' + snap.followers + '</b><span>फ़ॉलोअर्स</span></div><div class="stat"><b>' + snap.posts + '</b><span>पोस्ट</span></div><div class="stat"><b>' + snap.dashboardViews30d + '</b><span>30 दिन में डैशबोर्ड व्यू</span></div></div>' +
     '<p class="why">भाग 1 पर 1,381 व्यू आए। भाग 2 पर 210 और भाग 3 पर 188। लोग कहानी देख रहे हैं, पेज पर रुक नहीं रहे। आज का काम फ़ॉलो की वजह बनाना है।</p></article>' +
     '<article class="card"><h2>रील्स</h2>' + reelRows + "</article>" +
     '<article class="card"><h2>आज रात की सूची</h2>' + fixes + "</article>" +
