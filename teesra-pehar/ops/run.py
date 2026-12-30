@@ -28,7 +28,10 @@ def maybe_rewrite(spec, draft, problems, lessons):
         + " Return only the corrected Hindi draft."
     )
     user = "Problems:\n- " + "\n- ".join(problems) + "\n\nLessons:\n" + lesson_text + "\n\nDraft:\n" + draft
-    return providers.complete(spec, system, user), spec["provider"]
+    try:
+        return providers.complete(spec, system, user), spec["provider"]
+    except RuntimeError:
+        return review.correct(draft), "rules-after-provider-error"
 
 
 def main():

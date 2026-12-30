@@ -22,6 +22,32 @@ PROVIDERS = {
         "model": "openai/gpt-4.1-mini",
         "style": "openai",
     },
+    "deepseek": {
+        "url": "https://api.deepseek.com/v1/chat/completions",
+        "model": "deepseek-chat",
+        "style": "openai",
+    },
+    "mistral": {
+        "url": "https://api.mistral.ai/v1/chat/completions",
+        "model": "mistral-small-latest",
+        "style": "openai",
+    },
+    "together": {
+        "url": "https://api.together.xyz/v1/chat/completions",
+        "model": "meta-llama/Llama-3.3-70B-Instruct-Turbo",
+        "style": "openai",
+    },
+    "xai": {
+        "url": "https://api.x.ai/v1/chat/completions",
+        "model": "grok-4",
+        "style": "openai",
+    },
+    "ollama": {
+        "url": "http://127.0.0.1:11434/v1/chat/completions",
+        "model": "llama3.2",
+        "style": "openai",
+        "key_optional": True,
+    },
     "anthropic": {
         "url": "https://api.anthropic.com/v1/messages",
         "model": "claude-sonnet-4-5",
@@ -43,18 +69,33 @@ PROVIDERS = {
 def configured():
     provider = os.environ.get("AI_PROVIDER", "").strip().lower()
     key = os.environ.get("AI_API_KEY", "").strip()
-    if not provider or not key:
+    base = os.environ.get("AI_BASE_URL", "").strip()
+    if not provider and base:
+        provider = "custom"
+    if not provider:
         return None
-    if provider not in PROVIDERS and not os.environ.get("AI_BASE_URL"):
-        raise SystemExit("AI_PROVIDER must be openai, groq, openrouter, anthropic, gemini, or custom.")
     spec = dict(PROVIDERS.get(provider, PROVIDERS["custom"]))
+    if provider not in PROVIDERS and not base:
+        raise SystemExit("Unknown provider needs AI_BASE_URL. Any OpenAI-style API works.")
+    if not key and not spec.get("key_optional"):
+        return None
     spec["provider"] = provider
-    spec["key"] = key
+    spec["key"] = key or "ollama"
     spec["model"] = os.environ.get("AI_MODEL", spec["model"]).strip()
-    spec["url"] = os.environ.get("AI_BASE_URL", spec["url"]).strip()
+    spec["url"] = base or spec["url"]
     if not spec["url"] or not spec["model"]:
-        raise SystemExit("custom provider needs AI_BASE_URL and AI_MODEL.")
+        raise SystemExit("This provider needs AI_BASE_URL and AI_MODEL.")
     return spec
+
+
+def public_status():
+    try:
+        spec = configured()
+    except SystemExit as error:
+        return {"ready": False, "provider": None, "model": None, "error": str(error)}
+    if not spec:
+        return {"ready": False, "provider": None, "model": None, "error": None}
+    return {"ready": True, "provider": spec["provider"], "model": spec["model"], "error": None}
 
 
 def complete(spec, system, user):
@@ -103,7 +144,9 @@ def complete(spec, system, user):
             body = json.loads(response.read().decode("utf-8"))
     except urllib.error.HTTPError as error:
         detail = error.read().decode("utf-8", "replace")[:300]
-        raise SystemExit("Provider request failed: " + str(error.code) + " " + detail)
+        raise RuntimeError("Provider request failed: " + str(error.code) + " " + detail)
+    except urllib.error.URLError as error:
+        raise RuntimeError("Provider could not be reached: " + str(error.reason))
 
     if spec["style"] == "anthropic":
         return body["content"][0]["text"].strip()

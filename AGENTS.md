@@ -16,4 +16,8 @@ Each company seat is an agent. Run one review cycle with:
 python3 teesra-pehar/ops/run.py --draft "रात 3 बजे कुएँ से आवाज़ आई" --job well
 ```
 
-Set `AI_PROVIDER` and `AI_API_KEY` to use openai, groq, openrouter, anthropic, gemini, or a custom OpenAI-style URL. Without a key, the cycle still reviews and corrects with local rules, then saves the lesson in `teesra-pehar/ops/memory/lessons.json`.
+Set `AI_PROVIDER` and `AI_API_KEY` to use openai, groq, openrouter, deepseek, mistral, together, xai, anthropic, gemini, ollama, or any other API. For an unlisted provider, also set `AI_BASE_URL` and `AI_MODEL`. Ollama can run with only `AI_PROVIDER=ollama`.
+
+Start the studio bridge with `python3 teesra-pehar/ops/server.py`. The सुधार tab then sends weak drafts to that provider. The key stays in the server environment and is not shown on the page.
+
+Without a key, the cycle still reviews and corrects with local rules, then saves the lesson in `teesra-pehar/ops/memory/lessons.json`.
