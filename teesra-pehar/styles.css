@@ -1,0 +1,208 @@
+:root {
+  --bg: #120c09;
+  --panel: #1c130f;
+  --ink: #f6ead8;
+  --mute: #cbb8a2;
+  --line: #3d2a20;
+  --lamp: #f0c14d;
+  --clay: #c4623a;
+  --good: #d7e3b0;
+  --shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+  font-family: "Hind", "Noto Sans Devanagari", sans-serif;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--bg); color: var(--ink); }
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 50% -10%, #3a2418 0%, transparent 42%),
+    var(--bg);
+  padding-bottom: 32px;
+}
+
+.top {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  padding: 22px 18px 8px;
+  max-width: 760px;
+  margin: 0 auto;
+}
+.top img { border-radius: 50%; box-shadow: var(--shadow); }
+.eyebrow { margin: 0; color: var(--lamp); letter-spacing: 0.04em; font-size: 13px; }
+h1 {
+  margin: 0;
+  font-family: "Tiro Devanagari Hindi", serif;
+  font-size: 34px;
+  line-height: 1.1;
+  font-weight: 400;
+}
+.sub, .why, .note, .meta { color: var(--mute); }
+.sub { margin: 2px 0 0; }
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 12px 18px;
+  max-width: 760px;
+  margin: 0 auto;
+  position: sticky;
+  top: 0;
+  background: rgba(18, 12, 9, 0.92);
+  backdrop-filter: blur(10px);
+  z-index: 2;
+}
+.tabs button, .copy, .ghost, .prompter-bar button {
+  border: 1px solid var(--line);
+  background: #241812;
+  color: var(--ink);
+  border-radius: 999px;
+  padding: 8px 14px;
+  font: inherit;
+  cursor: pointer;
+}
+.tabs button.on { background: var(--lamp); color: #1a1008; border-color: var(--lamp); font-weight: 700; }
+
+main { max-width: 760px; margin: 0 auto; padding: 0 18px; }
+.panel { display: none; }
+.panel.on { display: block; }
+
+.card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 16px;
+  margin: 12px 0;
+  box-shadow: var(--shadow);
+}
+.card h2, .card h3 {
+  font-family: "Tiro Devanagari Hindi", serif;
+  font-weight: 400;
+  margin: 0 0 8px;
+}
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+.stat {
+  background: #140e0b;
+  border-radius: 14px;
+  padding: 12px 8px;
+  text-align: center;
+}
+.stat b { display: block; font-size: 26px; color: var(--lamp); }
+.stat span { color: var(--mute); font-size: 13px; }
+
+.reel {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+}
+.reel:last-child { border-bottom: 0; }
+.views { color: var(--lamp); font-weight: 700; white-space: nowrap; }
+
+.fix {
+  display: grid;
+  grid-template-columns: 28px 1fr;
+  gap: 10px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+.fix:last-child { border-bottom: 0; }
+.fix input { width: 20px; height: 20px; margin-top: 4px; accent-color: var(--lamp); }
+.fix strong { display: block; }
+.done strong { text-decoration: line-through; color: var(--mute); }
+
+pre, .script {
+  white-space: pre-wrap;
+  background: #100b09;
+  border-radius: 12px;
+  padding: 12px;
+  line-height: 1.55;
+  font: inherit;
+  margin: 8px 0;
+}
+.row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.copy { background: var(--clay); border-color: var(--clay); color: white; font-weight: 700; }
+.ghost { background: transparent; }
+
+.part-nav { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+.part-nav button {
+  border: 1px solid var(--line);
+  background: #241812;
+  color: var(--ink);
+  border-radius: 999px;
+  padding: 8px 14px;
+  font: inherit;
+  cursor: pointer;
+}
+.part-nav button.on { background: var(--lamp); color: #1a1008; border-color: var(--lamp); font-weight: 700; }
+
+ul { padding-left: 18px; }
+li { margin: 4px 0; }
+
+.night {
+  display: grid;
+  grid-template-columns: 92px 1fr;
+  gap: 10px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+}
+.night b { color: var(--lamp); }
+
+#toast {
+  position: fixed;
+  left: 50%;
+  bottom: 18px;
+  transform: translateX(-50%);
+  background: var(--lamp);
+  color: #1a1008;
+  padding: 10px 16px;
+  border-radius: 999px;
+  font-weight: 700;
+  z-index: 5;
+}
+
+#prompter {
+  position: fixed;
+  inset: 0;
+  background: #070504;
+  z-index: 6;
+  overflow: auto;
+}
+.prompter-bar {
+  position: sticky;
+  top: 0;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  padding: 12px;
+  background: #140e0b;
+}
+#prompter-text {
+  font-family: "Tiro Devanagari Hindi", serif;
+  font-size: 34px;
+  line-height: 1.45;
+  padding: 24px 18px 60vh;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.icon-preview {
+  width: 148px;
+  height: 148px;
+  border-radius: 50%;
+  display: block;
+  margin: 8px 0;
+}
+
+@media (max-width: 520px) {
+  h1 { font-size: 30px; }
+  .night { grid-template-columns: 1fr; }
+  #prompter-text { font-size: 28px; }
+}

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>तीसरा पहर — ग्रोथ स्टूडियो</title>
+  <meta name="description" content="teesrapehar.official के लिए आज की ग्रोथ सूची, कैप्शन, और अगली 5 भागों वाली कहानी।" />
+  <link rel="icon" href="icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="top">
+    <img src="icon.svg" alt="" width="52" height="52" />
+    <div>
+      <p class="eyebrow">@teesrapehar.official</p>
+      <h1>तीसरा पहर</h1>
+      <p class="sub">रात 12 से 3 की गाँव वाली कहानियाँ</p>
+    </div>
+  </header>
+
+  <nav class="tabs" aria-label="स्टूडियो">
+    <button type="button" data-tab="aaj" class="on">आज</button>
+    <button type="button" data-tab="series">कुआँ</button>
+    <button type="button" data-tab="next">अगली कहानी</button>
+    <button type="button" data-tab="plan">10 रात</button>
+  </nav>
+
+  <main>
+    <section id="aaj" class="panel on"></section>
+    <section id="series" class="panel"></section>
+    <section id="next" class="panel"></section>
+    <section id="plan" class="panel"></section>
+  </main>
+
+  <div id="toast" role="status" hidden>कॉपी हो गया</div>
+  <div id="prompter" hidden>
+    <div class="prompter-bar">
+      <button type="button" id="prompter-close">बंद</button>
+      <button type="button" id="prompter-toggle">रोको</button>
+      <label>गति <input id="prompter-speed" type="range" min="16" max="56" value="28" /></label>
+    </div>
+    <div id="prompter-text"></div>
+  </div>
+
+  <script src="stories.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
