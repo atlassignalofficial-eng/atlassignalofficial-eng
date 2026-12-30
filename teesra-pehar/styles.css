@@ -63,6 +63,10 @@ h1 {
   font: inherit;
   cursor: pointer;
 }
+.tabs button {
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
 .tabs button.on { background: var(--lamp); color: #1a1008; border-color: var(--lamp); font-weight: 700; }
 
 main { max-width: 760px; margin: 0 auto; padding: 0 18px; }
@@ -192,6 +196,37 @@ li { margin: 4px 0; }
   max-width: 720px;
   margin: 0 auto;
 }
+
+.chain {
+  color: var(--lamp);
+  line-height: 1.5;
+  margin: 12px 0 0;
+}
+.roster { display: grid; gap: 10px; }
+.role {
+  background: #140e0b;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 12px;
+}
+.role-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  align-items: baseline;
+}
+.role-top span {
+  color: #1a1008;
+  background: var(--lamp);
+  border-radius: 999px;
+  min-width: 28px;
+  text-align: center;
+  font-weight: 700;
+  padding: 2px 8px;
+}
+.role p { margin: 6px 0 0; }
+ol { padding-left: 18px; }
+ol li { margin: 6px 0; }
 
 .icon-preview {
   width: 148px;
