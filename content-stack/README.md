@@ -15,9 +15,9 @@ This cloud agent cannot turn on marketplace plugins by itself. The files below a
 | youtube-research-skills | TubeLabHQ/youtube-research-skills | Niches, titles, thumbnails, scripts |
 | social-media-research-skills | ScrapeCreators/social-media-research-skills | Creator and audience research, including social posts |
 | avoid-ai-writing | conorbronsdon/avoid-ai-writing | Rewrite drafts so they sound less machine-written |
-| explainer-video | doorlessai/explainer-video | Explainer and animation styles. Skill and plugin files only; the large media pack was not copied |
+| explainer-video | doorlessai/explainer-video | Explainer styles, code demos, and the launch trailer |
 | remotion-skills | remotion-dev/skills | Official Remotion agent skills |
-| cinematic-studio | atlassignalofficial-eng/cinematic-studio | Code animation style skills. Demo media was not copied |
+| cinematic-studio | atlassignalofficial-eng/cinematic-studio | Code animation gallery, style demos, and poster frames |
 
 Exact commits are in `sources.json`.
 
@@ -50,6 +50,14 @@ Installed in `.cursor/agents/`:
 8. media-scout
 9. post-producer
 10. shot-director
+
+## Reference media
+
+Open `content-stack/references.html`.
+
+- Explainer Video trailer: `plugins/explainer-video/reference/launch-trailer-16x9.mp4` (40 seconds, 1920×1080).
+- Cinematic Studio demos: `plugins/cinematic-studio/index.html`. These references are code animations plus poster images.
+- Explainer style demos: `plugins/explainer-video/styles/`.
 
 ## Improvement loop
 
