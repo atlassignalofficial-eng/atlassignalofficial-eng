@@ -1,0 +1,62 @@
+[
+  {
+    "name": "youtube-content-os",
+    "sha": "af756fcb94eebdf0a1354291fb7ab1a85d15324f",
+    "repo": "atlassignalofficial-eng/youtube-content-os"
+  },
+  {
+    "name": "elevenlabs",
+    "sha": "f94b624e8dcfab89a500651fe1963b9122098882",
+    "repo": "elevenlabs/plugin"
+  },
+  {
+    "name": "remotion-superpowers",
+    "sha": "b784e09ad1d3e54c21db39878cacc72881edde7b",
+    "repo": "DojoCodingLabs/remotion-superpowers"
+  },
+  {
+    "name": "claude-youtube",
+    "sha": "6b4b9d94c3b2c0f07058610a7d241fb2cea53c1e",
+    "repo": "AgriciDaniel/claude-youtube"
+  },
+  {
+    "name": "youtube-research-skills",
+    "sha": "2fef9082d4371b66fa580da33869351f637a8e1d",
+    "repo": "TubeLabHQ/youtube-research-skills"
+  },
+  {
+    "name": "social-media-research-skills",
+    "sha": "20905eda7cf7f77c806479e74f0cc7f98be41258",
+    "repo": "ScrapeCreators/social-media-research-skills"
+  },
+  {
+    "name": "avoid-ai-writing",
+    "sha": "96380cb5ef7fa0440499fd3641347949b52defa7",
+    "repo": "conorbronsdon/avoid-ai-writing"
+  },
+  {
+    "name": "explainer-video",
+    "sha": "be559f988bb6f46134d199ba865d2df65f42a708",
+    "repo": "doorlessai/explainer-video"
+  },
+  {
+    "name": "remotion-skills",
+    "sha": "82b4a2d87e24bab5384976b91a8aa2ed3da4162a",
+    "repo": "remotion-dev/skills"
+  },
+  {
+    "name": "cinematic-studio",
+    "sha": "af2359daf8e74675ea754a91ff68bf84ffb8b9c8",
+    "repo": "atlassignalofficial-eng/cinematic-studio"
+  },
+  {
+    "name": "the-lalten",
+    "sha": "314b09fbed390b8bc98060d06bddb7912b57de51",
+    "repo": "ms7665/The-Lalten"
+  },
+  {
+    "name": "agentcut",
+    "sha": "3954696a55fc67380dbddd0c3a928ac19eeeb946",
+    "repo": "calderbuild/agentcut"
+  }
+]
